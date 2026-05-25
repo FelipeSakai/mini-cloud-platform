@@ -1,0 +1,13 @@
+{
+  "name": "mini-cloud-platform",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev:api",
+    "dev:api": "npm --prefix apps/api run start:dev",
+    "build:api": "npm --prefix apps/api run build",
+    "lint:api": "npm --prefix apps/api run lint",
+    "test:api": "npm --prefix apps/api run test",
+    "test:e2e:api": "npm --prefix apps/api run test:e2e"
+  }
+}
