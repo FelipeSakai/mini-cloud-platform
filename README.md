@@ -107,6 +107,17 @@ Everything else should wait until this loop is working end to end.
 
 - `docs/roadmap.md`: delivery plan by phase
 - `docs/architecture.md`: technical structure and module boundaries
+- `docs/progress.md`: current project state and next step
+- `docs/decision-log.md`: rationale and tradeoff history
+
+## Study Mode
+
+This repository is configured for study-oriented OpenCode sessions.
+
+- `opencode.json` sets a study-focused default agent
+- `AGENTS.md` defines the workflow rules for explanations and documentation
+- `.opencode/agents/study-builder.md` is the primary agent for implementation
+- `.opencode/agents/study-reviewer.md` is a reviewer agent for checking clarity and alignment
 
 ## Next Steps
 
